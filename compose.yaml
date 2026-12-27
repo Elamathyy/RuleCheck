@@ -1,0 +1,51 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: rulecheck
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set the local database password}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    mem_limit: 768m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d rulecheck"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  ollama:
+    image: ollama/ollama:latest
+    profiles: [full]
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_HOST: "0.0.0.0:11434"
+    volumes:
+      - models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+  app:
+    build: .
+    profiles: [full]
+    environment:
+      RULECHECK_DSN: postgresql://postgres:${POSTGRES_PASSWORD}@db:5432/rulecheck
+      RULECHECK_OLLAMA_URL: http://ollama:11434
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - cache:/cache
+      - corpus:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+    mem_limit: 4g
+volumes:
+  dbdata:
+  models:
+  cache:
+  corpus:

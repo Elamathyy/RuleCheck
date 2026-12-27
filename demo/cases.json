@@ -1,0 +1,83 @@
+[
+  {
+    "entity": "commercial_bank",
+    "question": "What is the cooling-off period for digital loans?",
+    "answer": "The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”. The cooling off period shall be determined by the bank in terms of its credit policy, subject to the period so determined not being less than one day.",
+    "sources": [
+      {
+        "id": "94a7b43e90a1194e1590bb7cb7ec645b89ee86e74a2c9c3fbe93e9d9e283c9db",
+        "title": "Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025",
+        "date": "2025-11-28",
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+        "status": "active",
+        "paragraph": "11",
+        "section": "B. Conduct and Customer Protection Requirements",
+        "text": "The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”. The cooling off period shall be determined by the bank in terms of its credit policy, subject to the period so determined not being less than one day. For borrower continuing with the loan even after cooling-off period, pre-payment shall continue to be allowed as per the Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Directions, 2025.",
+        "entity_type": "commercial_bank",
+        "effective_date": "2025-11-28",
+        "superseded_by": "",
+        "last_checked": "2026-12-26",
+        "chapter": "Chapter III - Digital Lending Guidelines",
+        "clause": "1",
+        "block_type": "text"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”. The cooling off period shall be determined by the bank in terms of its credit policy, subject to the period so determined not being less than one day.",
+        "quote": "The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”. The cooling off period shall be determined by the bank in terms of its credit policy, subject to the period so determined not being less than one day.",
+        "source_id": 1,
+        "source_position": 1
+      }
+    ],
+    "warnings": [
+      "Showing a verbatim source passage. Check its relevance and context."
+    ],
+    "elapsed_seconds": 38.79
+  },
+  {
+    "entity": "nbfc",
+    "question": "What consent must an NBFC obtain before collecting borrower data?",
+    "answer": "An NBFC shall ensure that any collection of data by their DLA and DLA of their LSP is need-based and with prior and explicit consent of the borrower having audit trail. In any case, an NBFC shall also ensure that DLA of NBFC / LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc.",
+    "sources": [
+      {
+        "id": "000763f285bffb74c97b83a46d1a550093727d9dd687e430f52787107f7521d9",
+        "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025",
+        "date": "2025-11-28",
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+        "status": "active",
+        "paragraph": "13",
+        "section": "C. Technology and Data Requirement",
+        "text": "An NBFC shall ensure that any collection of data by their DLA and DLA of their LSP is need-based and with prior and explicit consent of the borrower having audit trail. In any case, an NBFC shall also ensure that DLA of NBFC / LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc. A one-time access can be taken for camera, microphone, location or any other facility necessary for the purpose of on-boarding / KYC requirements only, with the explicit consent of the borrower.",
+        "entity_type": "nbfc",
+        "effective_date": "2025-11-28",
+        "superseded_by": "",
+        "last_checked": "2026-12-26",
+        "chapter": "Chapter III - Digital Lending",
+        "clause": "1",
+        "block_type": "text"
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "An NBFC shall ensure that any collection of data by their DLA and DLA of their LSP is need-based and with prior and explicit consent of the borrower having audit trail. In any case, an NBFC shall also ensure that DLA of NBFC / LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc.",
+        "quote": "An NBFC shall ensure that any collection of data by their DLA and DLA of their LSP is need-based and with prior and explicit consent of the borrower having audit trail. In any case, an NBFC shall also ensure that DLA of NBFC / LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc.",
+        "source_id": 1,
+        "source_position": 1
+      }
+    ],
+    "warnings": [
+      "Showing a verbatim source passage. Check its relevance and context."
+    ],
+    "elapsed_seconds": 5.96
+  },
+  {
+    "entity": "commercial_bank",
+    "question": "What is the weather in Chennai?",
+    "answer": "Not found in these documents.",
+    "sources": [],
+    "evidence": [],
+    "warnings": [],
+    "elapsed_seconds": 5.78
+  }
+]

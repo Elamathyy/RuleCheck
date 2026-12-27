@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RuleCheck | RBI passage search</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f2f6f8;color:#172b40;font:16px/1.55 system-ui,sans-serif}
+    main{max-width:920px;margin:auto;padding:30px 20px}header{background:linear-gradient(115deg,#14283f,#126567);color:white;padding:30px;border-radius:18px}
+    h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:10px 0}h2{margin:25px 0 10px}
+    a{color:#086c71}header a{color:#b9f4e8}form,article{background:white;border:1px solid #dce5eb;border-radius:14px;padding:20px;margin:14px 0}
+    label{display:block;font-weight:650;margin:8px 0 4px}input,select,button{font:inherit;border-radius:9px;padding:10px 12px}
+    input,select{width:100%;border:1px solid #aabcc7;background:#fff;color:#172b40}button{border:0;background:#126567;color:#fff;cursor:pointer;margin-top:12px}
+    article p{white-space:pre-wrap}small,.muted{color:#526a79}button:disabled{opacity:.6}
+  </style>
+</head>
+<body><main>
+<header><small style="color:#a3e5dc">RULECHECK · BROWSER SEARCH</small>
+<h1>Search RBI passages</h1>
+<p>Find matching passages from the indexed Commercial Bank and NBFC Credit Facilities Directions.</p>
+<a href="/">← Recorded model examples</a></header>
+<form id="search">
+  <label for="entity">Regulated entity</label>
+  <select id="entity"><option value="commercial_bank">Commercial bank</option><option value="nbfc">NBFC</option></select>
+  <label for="q">Research question</label>
+  <input id="q" required minlength="3" maxlength="500" placeholder="What is the cooling-off period for digital loans?">
+  <button id="submit">Search passages</button>
+</form>
+<p class="muted">This public demo ranks passages in your browser using keyword search. The full local application also uses embeddings, reranking and Ollama. Verify the original RBI document before relying on a passage.</p>
+<section aria-live="polite" id="results"></section>
+</main><script src="/search.js" defer></script></body></html>

@@ -1,0 +1,361 @@
+{
+  "split": "dev",
+  "draft_labels_allowed": true,
+  "results": {
+    "bm25": {
+      "answerable": 60,
+      "recall_at_5": 0.9,
+      "mrr_at_5": 0.7663888888888889,
+      "mean_seconds": 0.027979355000449384,
+      "failures": [
+        {
+          "question": "For a commercial bank, what do the digital lending directions say about borrower assessment?",
+          "entity_type": "commercial_bank",
+          "expected_paragraph": "8",
+          "retrieved": [
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "7",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "34",
+              "chapter": "Chapter IV - Lending against Gold and Silver Collateral"
+            },
+            {
+              "paragraph": "12",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "14",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            }
+          ]
+        },
+        {
+          "question": "For an NBFC, what do the digital lending directions say about borrower assessment?",
+          "entity_type": "nbfc",
+          "expected_paragraph": "8",
+          "retrieved": [
+            {
+              "paragraph": "14",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "12",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "33",
+              "chapter": "Chapter IV - Lending against Gold and Silver Collateral"
+            },
+            {
+              "paragraph": "10",
+              "chapter": "Chapter III - Digital Lending"
+            }
+          ]
+        },
+        {
+          "question": "For a commercial bank, what do the digital lending directions say about privacy policies?",
+          "entity_type": "commercial_bank",
+          "expected_paragraph": "15",
+          "retrieved": [
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "9",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "6",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "14",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "9",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            }
+          ]
+        },
+        {
+          "question": "For an NBFC, what do the digital lending directions say about privacy policies?",
+          "entity_type": "nbfc",
+          "expected_paragraph": "15",
+          "retrieved": [
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "6",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "14",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "9",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "9",
+              "chapter": "Chapter III - Digital Lending"
+            }
+          ]
+        },
+        {
+          "question": "For a commercial bank, what do the digital lending directions say about eligible DLG providers?",
+          "entity_type": "commercial_bank",
+          "expected_paragraph": "19",
+          "retrieved": [
+            {
+              "paragraph": "224",
+              "chapter": "Chapter XIV - Finance to Non-Banking Financial Companies (NBFCs)"
+            },
+            {
+              "paragraph": "20",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "5",
+              "chapter": "Chapter II - Role of The Board"
+            },
+            {
+              "paragraph": "23",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            }
+          ]
+        },
+        {
+          "question": "For an NBFC, what do the digital lending directions say about the DLG cap?",
+          "entity_type": "nbfc",
+          "expected_paragraph": "24",
+          "retrieved": [
+            {
+              "paragraph": "20",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "19",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "25",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "23",
+              "chapter": "Chapter III - Digital Lending"
+            }
+          ]
+        }
+      ]
+    },
+    "vector": {
+      "answerable": 60,
+      "recall_at_5": 0.9333333333333333,
+      "mrr_at_5": 0.7686111111111114,
+      "mean_seconds": 0.5710657799996018,
+      "failures": [
+        {
+          "question": "What checks must a bank make before signing with a lending service provider?",
+          "entity_type": "commercial_bank",
+          "expected_paragraph": "6",
+          "retrieved": [
+            {
+              "paragraph": "9",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "8",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "10",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "219X",
+              "chapter": "Chapter XIII - Loans Against Financial Assets"
+            },
+            {
+              "paragraph": "257",
+              "chapter": "Chapter XV - Export Credit"
+            }
+          ]
+        },
+        {
+          "question": "For a commercial bank, what do the digital lending directions say about borrower assessment?",
+          "entity_type": "commercial_bank",
+          "expected_paragraph": "8",
+          "retrieved": [
+            {
+              "paragraph": "4",
+              "chapter": "Chapter I - Preliminary"
+            },
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "4",
+              "chapter": "Chapter I - Preliminary"
+            },
+            {
+              "paragraph": "13",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            }
+          ]
+        },
+        {
+          "question": "For an NBFC, what do the digital lending directions say about DLG provider due diligence?",
+          "entity_type": "nbfc",
+          "expected_paragraph": "20",
+          "retrieved": [
+            {
+              "paragraph": "26",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "6",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "19",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "28",
+              "chapter": "Chapter III - Digital Lending"
+            }
+          ]
+        },
+        {
+          "question": "For a commercial bank, what do the digital lending directions say about the DLG cap?",
+          "entity_type": "commercial_bank",
+          "expected_paragraph": "24",
+          "retrieved": [
+            {
+              "paragraph": "26",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "21",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "21",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending Guidelines"
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "answerable": 60,
+      "recall_at_5": 0.9666666666666667,
+      "mrr_at_5": 0.8833333333333333,
+      "mean_seconds": 0.28781940666655526,
+      "failures": [
+        {
+          "question": "For an NBFC, what do the digital lending directions say about DLG provider due diligence?",
+          "entity_type": "nbfc",
+          "expected_paragraph": "20",
+          "retrieved": [
+            {
+              "paragraph": "26",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "19",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "6",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "25",
+              "chapter": "Chapter III - Digital Lending"
+            }
+          ]
+        },
+        {
+          "question": "For an NBFC, what do the digital lending directions say about the DLG cap?",
+          "entity_type": "nbfc",
+          "expected_paragraph": "24",
+          "retrieved": [
+            {
+              "paragraph": "26",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "23",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "18",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "25",
+              "chapter": "Chapter III - Digital Lending"
+            },
+            {
+              "paragraph": "22",
+              "chapter": "Chapter III - Digital Lending"
+            }
+          ]
+        }
+      ]
+    },
+    "rerank": {
+      "answerable": 60,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9241666666666667,
+      "mean_seconds": 3.656669214999662,
+      "failures": []
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025",
+    "date": "2025-11-28",
+    "effective_date": "2025-11-28",
+    "entity_type": "commercial_bank",
+    "status": "active",
+    "superseded_by": "",
+    "last_checked": "2026-12-26",
+    "consolidated_as_of": "2026-10-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "amendment_notes": "Consolidated version; individual provisions may have different commencement dates."
+  },
+  {
+    "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025",
+    "date": "2025-11-28",
+    "effective_date": "2025-11-28",
+    "entity_type": "nbfc",
+    "status": "active",
+    "superseded_by": "",
+    "last_checked": "2026-12-26",
+    "consolidated_as_of": "2026-07-15",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "amendment_notes": "Consolidated version; individual provisions may have different commencement dates."
+  }
+]

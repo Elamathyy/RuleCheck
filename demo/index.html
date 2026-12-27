@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RuleCheck | Recorded demonstration</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f8;color:#172b40;font:16px/1.6 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:32px 20px}header{background:linear-gradient(115deg,#14283f,#126567);color:white;padding:36px;border-radius:20px}h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:12px 0}small{letter-spacing:1.5px;color:#88e1d5;font-weight:700}h2{margin-top:32px}article{background:white;border:1px solid #dce5eb;border-radius:14px;padding:20px;margin:12px 0}img,video{width:100%;border-radius:12px}a{color:#087f82}blockquote{border-left:3px solid #087f82;padding-left:14px;margin-left:0;color:#4b6374}.tag{font-size:12px;background:#dcefeb;padding:4px 9px;border-radius:20px}
+</style></head><body><main>
+<header><small>RULECHECK · RECORDED DEMO</small><h1>RBI research assistant</h1>
+<p>Explore recorded local-model answers and their source evidence. This public preview does not run an LLM or accept private questions.</p></header>
+<p><a href="/search.html">Try interactive RBI passage search →</a></p>
+<h2>Dashboard preview</h2><img src="dashboard.png" alt="RuleCheck research dashboard">
+<h2>Recorded answers</h2><div id="cases">Loading recorded examples…</div>
+<h2>Walkthrough</h2><video controls preload="metadata" src="walkthrough.mp4"></video>
+<p>The complete application runs locally with Ollama, PostgreSQL and FastAPI. Verify all regulatory statements against the linked RBI directions.</p>
+</main><script>
+fetch('cases.json').then(r=>r.json()).then(rows=>{
+ const root=document.getElementById('cases');root.replaceChildren();
+ function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+ rows.forEach(r=>{const card=el('article','');card.append(el('span',r.entity),el('h3',r.question),el('p',r.answer));
+ (r.evidence||[]).forEach(e=>card.append(el('blockquote',e.quote)));
+ (r.sources||[]).forEach(s=>{const a=el('a',s.title+' · ¶ '+s.paragraph);const u=new URL(s.url);
+ if(u.protocol==='https:'&&['rbi.org.in','www.rbi.org.in'].includes(u.hostname)){a.href=u.href;a.target='_blank';a.rel='noopener noreferrer'}card.append(a,el('br',''))});
+ root.append(card)});
+}).catch(()=>document.getElementById('cases').textContent='Recorded examples unavailable.');
+</script></body></html>

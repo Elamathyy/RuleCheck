@@ -1,0 +1,8 @@
+{
+  "fixed_characters": {
+    "answerable": 8,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.9375,
+    "elapsed_seconds_including_setup": 435.0
+  }
+}

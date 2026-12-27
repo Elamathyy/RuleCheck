@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+httpx
+psycopg[binary]
+pgvector
+torch==2.10.0
+transformers==4.48.3
+sentence-transformers==3.4.1
+rank-bm25
+pdfplumber
+pytest

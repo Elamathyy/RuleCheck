@@ -1,0 +1,55 @@
+{
+  "warning": "Small unverified dev sample; exploratory only. No test data used.",
+  "sample_answerable": 8,
+  "sample_unknown": 4,
+  "variants": {
+    "baseline": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9375,
+      "elapsed_seconds_including_setup": 262.53
+    },
+    "chunk_900": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9375,
+      "elapsed_seconds_including_setup": 151.88
+    },
+    "chunk_2200": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9375,
+      "elapsed_seconds_including_setup": 400.58
+    },
+    "embedding_minilm": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.84375,
+      "elapsed_seconds_including_setup": 149.3
+    },
+    "reranker_l12": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9375,
+      "elapsed_seconds_including_setup": 68.74
+    },
+    "candidates_10": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9375,
+      "elapsed_seconds_including_setup": 10.71
+    },
+    "candidates_40": {
+      "answerable": 8,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9375,
+      "elapsed_seconds_including_setup": 615.14
+    }
+  },
+  "threshold_suggestion": {
+    "value": -3.426718235015869,
+    "balanced_accuracy": 1.0,
+    "default": 0,
+    "default_balanced_accuracy": 0.9375
+  }
+}

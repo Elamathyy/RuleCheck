@@ -1,0 +1,11 @@
+.git
+.env*
+local.override.ps1
+private-notes
+data
+models
+.venv
+**/__pycache__
+.pytest_cache
+eval/*.local.json
+*.zip

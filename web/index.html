@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2d">
+  <title>RuleCheck — Regulatory research workspace</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brandmark" aria-hidden="true">R<span>✓</span></span><div>RuleCheck<small>Research workspace</small></div></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav aria-label="Workspace">
+        <button class="nav active" data-page="research"><span data-icon="chat"></span> Research assistant</button>
+        <button class="nav" data-page="library"><span data-icon="book"></span> Document library <b id="doc-count">—</b></button>
+      </nav>
+      <div class="side-label history-label">THIS SESSION</div>
+      <div id="history" class="history"><p>Your recent questions will appear here.</p></div>
+      <div class="side-bottom"><span class="shield" data-icon="shield"></span><div>Local workspace<small>On-device AI processing</small></div></div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <button id="menu" class="menu" aria-label="Toggle navigation">☰</button>
+        <div class="crumb">Workspace <span>/</span> <strong id="crumb-page">Research assistant</strong></div>
+        <div class="status" id="status"><i></i><span>Checking services</span></div>
+      </header>
+      <section id="research" class="page">
+        <div class="hero">
+          <div class="hero-pattern" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="eyebrow"><span class="spark" data-icon="spark"></span> REGULATORY RESEARCH</div>
+            <h1>RBI Digital Lending<br><em>Research Assistant</em></h1>
+            <p>Explore RBI circulars, compare requirements and trace answers back to the original passages.</p>
+          </div>
+          <div class="hero-art" aria-hidden="true"><div class="paper back"></div><div class="paper front"><span>RBI</span><i></i><i></i><i></i><b>✓</b></div></div>
+        </div>
+        <div id="welcome">
+          <div class="section-head"><div><div class="kicker">GET STARTED</div><h2>Explore a topic</h2></div><span class="muted">Select a question to research</span></div>
+          <div id="suggestions" class="suggestions"></div>
+          <div class="note"><span data-icon="shield"></span><span>Answers use the indexed RBI documents. Always verify the cited passage and its current status.</span></div>
+        </div>
+        <div id="conversation" aria-live="polite" hidden></div>
+        <form id="ask-form" class="composer">
+          <label for="question">Ask a research question</label>
+          <label for="entity">Regulated entity</label>
+          <select id="entity" required>
+            <option value="">Select commercial bank or NBFC</option>
+            <option value="commercial_bank" selected>Commercial bank</option>
+            <option value="nbfc">NBFC</option>
+          </select>
+          <textarea id="question" maxlength="1000" rows="2" placeholder="e.g. What are the requirements for a digital loan’s cooling-off period?"></textarea>
+          <div class="compose-bottom"><span>Local model · RBI documents only</span><button id="submit" type="submit"><span data-icon="send"></span> Ask RuleCheck</button></div>
+        </form>
+        <p class="footnote">Research support only. Not legal or compliance advice.</p>
+      </section>
+      <section id="library" class="page" hidden>
+        <div class="kicker">SOURCE COLLECTION</div><h1 class="library-title">Document library</h1>
+        <p class="library-intro">Official RBI sources configured for this workspace. Status labels require independent verification.</p>
+        <input id="filter" type="search" placeholder="Search titles or dates…" aria-label="Search documents">
+        <div id="documents" class="documents"></div>
+      </section>
+    </main>
+  </div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

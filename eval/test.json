@@ -1,0 +1,227 @@
+[
+  {
+    "question": "What disclosures must a bank provide to a digital borrower?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "9",
+    "answerable": true,
+    "verified": false,
+    "topic": "9"
+  },
+  {
+    "question": "For a commercial bank, what do the digital lending directions say about borrower disclosures?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "9",
+    "answerable": true,
+    "verified": false,
+    "topic": "9"
+  },
+  {
+    "question": "What documents must an NBFC share with the borrower after approval?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "9",
+    "answerable": true,
+    "verified": false,
+    "topic": "9"
+  },
+  {
+    "question": "For an NBFC, what do the digital lending directions say about borrower disclosures?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "9",
+    "answerable": true,
+    "verified": false,
+    "topic": "9"
+  },
+  {
+    "question": "Can a bank’s lending app access a borrower’s contact list?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "13",
+    "answerable": true,
+    "verified": false,
+    "topic": "13"
+  },
+  {
+    "question": "For a commercial bank, what do the digital lending directions say about collection and sharing of personal data?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "13",
+    "answerable": true,
+    "verified": false,
+    "topic": "13"
+  },
+  {
+    "question": "What consent must an NBFC obtain before collecting personal data?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "13",
+    "answerable": true,
+    "verified": false,
+    "topic": "13"
+  },
+  {
+    "question": "For an NBFC, what do the digital lending directions say about collection and sharing of personal data?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "13",
+    "answerable": true,
+    "verified": false,
+    "topic": "13"
+  },
+  {
+    "question": "Must a bank report digitally originated loans to credit information companies?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "17",
+    "answerable": true,
+    "verified": false,
+    "topic": "17"
+  },
+  {
+    "question": "For a commercial bank, what do the digital lending directions say about credit bureau reporting?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "17",
+    "answerable": true,
+    "verified": false,
+    "topic": "17"
+  },
+  {
+    "question": "What digital loan reporting obligations does an NBFC have to CICs?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "17",
+    "answerable": true,
+    "verified": false,
+    "topic": "17"
+  },
+  {
+    "question": "For an NBFC, what do the digital lending directions say about credit bureau reporting?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "17",
+    "answerable": true,
+    "verified": false,
+    "topic": "17"
+  },
+  {
+    "question": "When is a bank prohibited from entering a DLG arrangement?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "21",
+    "answerable": true,
+    "verified": false,
+    "topic": "21"
+  },
+  {
+    "question": "For a commercial bank, what do the digital lending directions say about DLG restrictions?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "21",
+    "answerable": true,
+    "verified": false,
+    "topic": "21"
+  },
+  {
+    "question": "Which digital credit facilities cannot be covered by an NBFC’s DLG?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "21",
+    "answerable": true,
+    "verified": false,
+    "topic": "21"
+  },
+  {
+    "question": "For an NBFC, what do the digital lending directions say about DLG restrictions?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "21",
+    "answerable": true,
+    "verified": false,
+    "topic": "21"
+  },
+  {
+    "question": "Does DLG invocation change how a bank classifies an NPA?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "25",
+    "answerable": true,
+    "verified": false,
+    "topic": "25"
+  },
+  {
+    "question": "For a commercial bank, what do the digital lending directions say about NPA recognition with DLG?",
+    "entity_type": "commercial_bank",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156",
+    "paragraph": "25",
+    "answerable": true,
+    "verified": false,
+    "topic": "25"
+  },
+  {
+    "question": "How must an NBFC recognise a loan as non-performing when DLG is invoked?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "25",
+    "answerable": true,
+    "verified": false,
+    "topic": "25"
+  },
+  {
+    "question": "For an NBFC, what do the digital lending directions say about NPA recognition with DLG?",
+    "entity_type": "nbfc",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+    "paragraph": "25",
+    "answerable": true,
+    "verified": false,
+    "topic": "25"
+  },
+  {
+    "question": "What interest rate will a specific bank offer me tomorrow?",
+    "entity_type": "commercial_bank",
+    "url": null,
+    "paragraph": null,
+    "answerable": false,
+    "verified": false,
+    "topic": "unknown"
+  },
+  {
+    "question": "What was the RBI governor’s speech yesterday?",
+    "entity_type": "commercial_bank",
+    "url": null,
+    "paragraph": null,
+    "answerable": false,
+    "verified": false,
+    "topic": "unknown"
+  },
+  {
+    "question": "Does my employer’s internal lending policy allow this loan?",
+    "entity_type": "commercial_bank",
+    "url": null,
+    "paragraph": null,
+    "answerable": false,
+    "verified": false,
+    "topic": "unknown"
+  },
+  {
+    "question": "Which exact LSP did a particular bank onboard yesterday?",
+    "entity_type": "commercial_bank",
+    "url": null,
+    "paragraph": null,
+    "answerable": false,
+    "verified": false,
+    "topic": "unknown"
+  },
+  {
+    "question": "Who is the current grievance officer at my particular lender?",
+    "entity_type": "commercial_bank",
+    "url": null,
+    "paragraph": null,
+    "answerable": false,
+    "verified": false,
+    "topic": "unknown"
+  }
+]
